@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Joy Homes - Đối tác phân phối bất động sản</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header with Logo -->
+        <header>
+            <div class="logo-container">
+                <img src="http://joyhomes.com.vn/wp-content/uploads/2026/01/Logo-JOY-HOMES-working-file-02.png" 
+                     alt="Joy Homes Logo" 
+                     class="logo">
+            </div>
+        </header>
+
+        <!-- Project Tabs -->
+        <nav class="tabs-container">
+            <div class="tabs" id="projectTabs">
+                <!-- Tabs will be dynamically loaded from config -->
+            </div>
+        </nav>
+
+        <!-- Data Table Container -->
+        <main class="content">
+            <div class="loading" id="loading">
+                <div class="spinner"></div>
+                <p>Đang tải dữ liệu...</p>
+            </div>
+            
+            <div class="table-wrapper" id="tableWrapper" style="display: none;">
+                <div class="table-header">
+                    <h2 id="projectTitle">Dự án</h2>
+                    <div class="filter-container">
+                        <input type="text" 
+                               id="searchInput" 
+                               placeholder="Tìm kiếm căn hộ..."
+                               class="search-input">
+                    </div>
+                </div>
+                
+                <div class="table-container">
+                    <table id="dataTable">
+                        <thead>
+                            <tr>
+                                <!-- Table headers will be dynamically loaded -->
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Table data will be dynamically loaded -->
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="note">
+                    <p><strong>Lưu ý:</strong> Các căn được đánh dấu vui lòng liên hệ admin để kiểm tra.</p>
+                </div>
+            </div>
+        </main>
+
+        <!-- Footer with Office Information and Contacts -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="company-info">
+                    <h3>Joy Homes - Đối tác chiến lược phân phối các dự án bất động sản</h3>
+                </div>
+
+                <div class="offices-section">
+                    <h4>📍 Văn phòng bán hàng:</h4>
+                    <ul class="office-list">
+                        <li><strong>Văn phòng chính:</strong> Sao Biển 23 - 85&427, Vinhomes Ocean Park 1, Gia Lâm, Hà Nội</li>
+                        <li><strong>Chi nhánh 2:</strong> SH7 - 65 Vinhomes Ocean Park 2, Văn Giang, Hưng Yên</li>
+                        <li><strong>Chi nhánh 3:</strong> KĐ1-02 Vinhomes Ocean Park 2, Văn Giang, Hưng Yên</li>
+                        <li><strong>Chi nhánh 4:</strong> 201 Trường Chinh, Hà Nội</li>
+                        <li><strong>Chi nhánh 5:</strong> Số 124 - đường N3C, khu đô thị The Global City, phường An Phú, TP. Hồ Chí Minh</li>
+                        <li><strong>Chi nhánh 6:</strong> TT-Sh02, Thủy Trúc Đ. Thủy Nguyên, Khu đô thị Ecopark, Hưng Yên</li>
+                    </ul>
+                </div>
+
+                <div class="contacts-section" id="contactsSection">
+                    <h4>☎️ Liên hệ hỗ trợ:</h4>
+                    <div class="project-contacts" id="projectContacts">
+                        <!-- Project contacts will be dynamically loaded based on selected tab -->
+                    </div>
+                </div>
+
+                <div class="copyright">
+                    <p>&copy; 2026 Joy Homes. All rights reserved.</p>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
