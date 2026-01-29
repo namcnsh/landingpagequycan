@@ -7,7 +7,7 @@ const PROJECTS_CONFIG = {
     'lumiere-essence-peak': {
         name: 'Lumiere Essence Peak',
         sheetId: '1Rfnb0HpGxQUFWl12xeG7AbddCxzFbZ1cDop7XFjl36o', // ID của Google Sheet (lấy từ URL)
-        sheetName: 'Sheet1', // Tên sheet trong file (mặc định là Sheet1)
+        sheetName: 'Trang tính1', // Tên sheet trong file - không có khoảng trắng
         contacts: [
             {
                 title: 'GĐDA Minh Ngọc',
@@ -166,10 +166,13 @@ async function loadProjectData(projectKey) {
             return;
         }
         
-        // Build Google Sheets API URL
-        const url = `https://sheets.googleapis.com/v4/spreadsheets/${project.sheetId}/values/${project.sheetName}?key=${GOOGLE_API_KEY}`;
+        // Build Google Sheets API URL - Encode tên sheet để xử lý khoảng trắng và ký tự đặc biệt
+        const encodedSheetName = encodeURIComponent(project.sheetName);
+        const url = `https://sheets.googleapis.com/v4/spreadsheets/${project.sheetId}/values/${encodedSheetName}?key=${GOOGLE_API_KEY}`;
         
         console.log('Đang tải dữ liệu từ:', url);
+        console.log('Sheet name:', project.sheetName);
+        console.log('Encoded sheet name:', encodedSheetName);
         
         const response = await fetch(url);
         
